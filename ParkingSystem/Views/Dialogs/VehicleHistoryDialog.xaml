@@ -1,0 +1,59 @@
+﻿<Window x:Class="ParkingSystem.Views.Dialogs.VehicleHistoryDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:helpers="clr-namespace:ParkingSystem.Helpers"
+        Title="Lịch sử thẻ và phí của xe" Height="515" Width="720"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize" WindowStyle="ToolWindow"
+        Background="#F5F8FF">
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/Styles/DialogCardStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <helpers:BoolToStatusConverter x:Key="BoolToStatusConverter"/>
+        </ResourceDictionary>
+    </Window.Resources>
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Tiêu đề -->
+        <TextBlock Text="Lịch sử thẻ và phí xe"
+                   Style="{StaticResource DialogCardTitle}"
+                   Grid.Row="0" Grid.ColumnSpan="2" Margin="0,0,0,16"/>
+
+        <!-- Danh sách thẻ -->
+        <TextBlock Text="Danh sách thẻ từng gán cho xe này:"
+                   Style="{StaticResource DialogCardLabel}"
+                   Grid.Row="1" Margin="0,0,0,6"/>
+        <DataGrid Grid.Row="2" ItemsSource="{Binding RFIDCardHistory}"
+                  AutoGenerateColumns="False" Margin="0,0,0,10" MinHeight="110">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Mã thẻ" Binding="{Binding CardCode}" Width="*" />
+                <DataGridTextColumn Header="Loại thẻ" Binding="{Binding CardType}" Width="80" />
+                <DataGridTextColumn Header="Từ ngày" Binding="{Binding StartDate}" Width="100" />
+                <DataGridTextColumn Header="Đến ngày" Binding="{Binding ExpiryDate}" Width="100" />
+                <DataGridTextColumn Header="Trạng thái" Binding="{Binding IsActive, Converter={StaticResource BoolToStatusConverter}}" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Lịch sử phí -->
+        <TextBlock Grid.Row="3" Text="Lịch sử phí/Payment logs:"
+                   Style="{StaticResource DialogCardLabel}" Foreground="Green" Margin="0,0,0,6"/>
+        <DataGrid Grid.Row="4" ItemsSource="{Binding PaymentLogHistory}"
+                  AutoGenerateColumns="False" Margin="0,0,0,0" MinHeight="100">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Thời gian" Binding="{Binding LogTime}" Width="120"/>
+                <DataGridTextColumn Header="Loại phí" Binding="{Binding FeeType}" Width="100"/>
+                <DataGridTextColumn Header="Mã thẻ" Binding="{Binding CardId}" Width="80"/>
+                <DataGridTextColumn Header="Số tiền" Binding="{Binding Amount}" Width="80"/>
+                <DataGridTextColumn Header="Ghi chú" Binding="{Binding Note}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

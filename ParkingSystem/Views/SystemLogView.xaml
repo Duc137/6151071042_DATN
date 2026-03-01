@@ -1,0 +1,100 @@
+﻿<UserControl x:Class="ParkingSystem.Views.SystemLogView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ParkingSystem.ViewModels"
+             Height="Auto" Width="Auto">
+
+    <UserControl.DataContext>
+        <vm:SystemLogViewModel />
+    </UserControl.DataContext>
+
+    <Grid Margin="20" Background="#FFF">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Thanh lọc, tìm kiếm -->
+        <StackPanel Orientation="Horizontal"
+                    Margin="0,0,0,14"
+                    Grid.Row="0"
+                    VerticalAlignment="Center">
+            <TextBox Width="160"
+                     Style="{StaticResource BlueCardTextBox}"
+                     Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}" />
+
+            <TextBlock Text="Từ:"
+                       VerticalAlignment="Center"
+                       Margin="0,0,4,0"
+                       Foreground="#00246B"
+                       FontWeight="SemiBold"/>
+
+            <DatePicker SelectedDate="{Binding FromDate}"
+                        Width="110"
+                        Margin="0,0,8,0"/>
+
+            <TextBlock Text="Đến:"
+                       VerticalAlignment="Center"
+                       Margin="0,0,4,0"
+                       Foreground="#00246B"
+                       FontWeight="SemiBold"/>
+
+            <DatePicker SelectedDate="{Binding ToDate}"
+                        Width="110"
+                        Margin="0,0,8,0"/>
+
+            <Button Content="Tìm kiếm"
+                    Command="{Binding SearchCommand}"
+                    Style="{StaticResource BlueCardButton}" />
+
+            <Button Content="Tải lại"
+                    Command="{Binding ReloadCommand}"
+                    Style="{StaticResource BlueCardButton}" />
+
+            <Button Content="Xuất Excel"
+                    Command="{Binding ExportCommand}"
+                    Style="{StaticResource BlueCardButton}" />
+        </StackPanel>
+
+        <!-- BỌC NGOÀI BẰNG SCROLLVIEWER để đảm bảo kéo ngang luôn hoạt động -->
+        <ScrollViewer Grid.Row="1"
+                      HorizontalScrollBarVisibility="Auto"
+                      VerticalScrollBarVisibility="Disabled"
+                      CanContentScroll="False">
+
+            <!-- Đặt MinWidth lớn hơn khung để ScrollViewer ngoài có cái mà kéo -->
+            <DataGrid ItemsSource="{Binding Logs}"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="False"
+                      CanUserDeleteRows="False"
+                      IsReadOnly="True"
+                      Style="{StaticResource BlueCardDataGrid}"
+                      MinWidth="1400"
+
+                      ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                      ScrollViewer.VerticalScrollBarVisibility="Auto">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Thời gian"
+                                        Binding="{Binding LogTime, StringFormat=yyyy-MM-dd HH:mm:ss}"
+                                        Width="160"/>
+
+                    <DataGridTextColumn Header="Người thao tác"
+                                        Binding="{Binding Username}"
+                                        Width="140"/>
+
+                    <DataGridTextColumn Header="Thao tác"
+                                        Binding="{Binding Action}"
+                                        Width="160"/>
+
+                    <!-- Đặt Width cụ thể để chắc chắn tổng width vượt khung -->
+                    <DataGridTextColumn Header="Chi tiết"
+                                        Binding="{Binding Details}"
+                                        Width="900"/>
+                </DataGrid.Columns>
+
+            </DataGrid>
+        </ScrollViewer>
+
+    </Grid>
+</UserControl>

@@ -1,0 +1,72 @@
+﻿<UserControl x:Class="ParkingSystem.Views.VehicleManagementView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="clr-namespace:ParkingSystem.ViewModels"
+    xmlns:helpers="clr-namespace:ParkingSystem.Helpers">
+    <UserControl.DataContext>
+        <vm:VehicleManagementViewModel/>
+    </UserControl.DataContext>
+    <UserControl.Resources>
+        <helpers:NullToBoolConverter x:Key="NullToBoolConverter"/>
+    </UserControl.Resources>
+    <Grid Margin="20" Background="#FFF">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Thanh tìm kiếm -->
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,14" Grid.Row="0">
+            <TextBox Width="200" Style="{StaticResource BlueCardTextBox}"
+                     Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"/>
+            <Button Content="Tìm kiếm" Command="{Binding SearchCommand}" Style="{StaticResource BlueCardButton}"/>
+            <Button Content="Thêm xe mới" Command="{Binding AddCommand}" Style="{StaticResource BlueCardButton}"/>
+            <Button Content="Xuất Excel" Command="{Binding ExportExcelCommand}" Style="{StaticResource BlueCardButton}"/>
+            <Button Content="Loại xe" Command="{Binding ManageVehicleTypeCommand}" Style="{StaticResource BlueCardButton}"/>
+        </StackPanel>
+
+        <!-- Bộ lọc nâng cao -->
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,14" Grid.Row="1">
+            <TextBlock Text="Loại xe:" VerticalAlignment="Center" Margin="0,0,4,0" Foreground="#00246B" FontWeight="SemiBold"/>
+            <ComboBox Width="120"
+                  ItemsSource="{Binding VehicleTypeList}" 
+                  DisplayMemberPath="TypeName"
+                  SelectedItem="{Binding SelectedVehicleType, Mode=TwoWay}" Margin="0,0,12,0"/>
+
+            <TextBlock Text="Trạng thái thẻ tháng:" VerticalAlignment="Center" Margin="0,0,4,0" Foreground="#00246B" FontWeight="SemiBold"/>
+            <ComboBox Width="120" SelectedValue="{Binding SelectedCardStatus, Mode=TwoWay}" Margin="0,0,12,0">
+                <ComboBoxItem Content="Tất cả" />
+                <ComboBoxItem Content="Có thẻ tháng" />
+                <ComboBoxItem Content="Chưa có thẻ tháng" />
+            </ComboBox>
+        </StackPanel>
+
+        <!-- DataGrid -->
+        <DataGrid ItemsSource="{Binding Vehicles}" SelectedItem="{Binding SelectedVehicle, Mode=TwoWay}"
+              AutoGenerateColumns="False" Grid.Row="2"
+              CanUserAddRows="False" CanUserDeleteRows="False" IsReadOnly="True"
+              Style="{StaticResource BlueCardDataGrid}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="40"/>
+                <DataGridTextColumn Header="Biển số" Binding="{Binding LicensePlate}" Width="120"/>
+                <DataGridTextColumn Header="Chủ xe" Binding="{Binding OwnerName}" Width="130"/>
+                <DataGridTextColumn Header="Căn cước" Binding="{Binding IdentityNumber}" Width="110"/>
+                <DataGridTextColumn Header="Loại xe" Binding="{Binding VehicleTypeId}" Width="100"/>
+                <DataGridTextColumn Header="Địa chỉ" Binding="{Binding Address}" Width="140"/>
+                <DataGridTextColumn Header="Số điện thoại" Binding="{Binding Phone}" Width="120"/>
+                <DataGridTextColumn Header="Ngày tạo" Binding="{Binding CreatedAt}" Width="130"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="3" HorizontalAlignment="Right" Margin="0,14,0,0">
+            <Button Content="Sửa" Command="{Binding EditCommand}" Style="{StaticResource BlueCardButton}"
+                    Margin="0,0,8,0" IsEnabled="{Binding SelectedVehicle, Converter={StaticResource NullToBoolConverter}}"/>
+            <Button Content="Xóa" Command="{Binding DeleteCommand}" Style="{StaticResource BlueCardButton}"
+                    IsEnabled="{Binding SelectedVehicle, Converter={StaticResource NullToBoolConverter}}"/>
+            <Button Content="Lịch sử thẻ/phí" Command="{Binding ShowHistoryCommand}" Style="{StaticResource BlueCardButton}"
+                    IsEnabled="{Binding SelectedVehicle, Converter={StaticResource NullToBoolConverter}}" Margin="0,0,8,0"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

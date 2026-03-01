@@ -1,0 +1,115 @@
+﻿<Window x:Class="ParkingSystem.Views.Dialogs.AddEditRFIDCardDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:helpers="clr-namespace:ParkingSystem.Helpers"
+        Title="Thông tin thẻ RFID"
+        Height="485" Width="461"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#F5F8FF">
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/Styles/DialogCardStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <helpers:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
+            <helpers:MonthlyOnlyConverter x:Key="MonthlyOnly"/>
+            <helpers:InverseBoolConverter x:Key="InverseBoolConverter"/>
+        </ResourceDictionary>
+    </Window.Resources>
+
+    <Grid Margin="22">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="120"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Tiêu đề -->
+        <TextBlock Text="THÔNG TIN THẺ RFID"
+                   Style="{StaticResource DialogCardTitle}"
+                   Grid.Row="0" Grid.ColumnSpan="2" Margin="0,0,0,16"/>
+
+        <!-- Mã thẻ RFID -->
+        <TextBlock Text="Mã thẻ RFID:" Style="{StaticResource DialogCardLabel}"
+                   Grid.Row="1" Grid.Column="0" Margin="0,0,8,12"/>
+        <TextBox Text="{Binding Card.CardCode}" Style="{StaticResource DialogCardTextBox}"
+                 Grid.Row="1" Grid.Column="1" Margin="0,0,0,12" />
+
+        <!-- Loại thẻ -->
+        <TextBlock Text="Loại thẻ:" Style="{StaticResource DialogCardLabel}"
+                   Grid.Row="2" Grid.Column="0" Margin="0,0,8,12"/>
+        <ComboBox SelectedValue="{Binding Card.CardType, UpdateSourceTrigger=PropertyChanged}"
+                  ItemsSource="{Binding CardTypeList}"
+                  Style="{StaticResource DialogCardComboBox}"
+                  Grid.Row="2" Grid.Column="1" Margin="0,0,0,12" />
+
+        <!-- Biển số xe (Monthly) -->
+        <TextBlock Text="Biển số xe:" Style="{StaticResource DialogCardLabel}"
+                   Grid.Row="3" Grid.Column="0" Margin="0,0,8,12"
+                   Visibility="{Binding Card.CardType, Converter={StaticResource MonthlyOnly}}" />
+        <TextBox Text="{Binding AssignedLicensePlate, UpdateSourceTrigger=PropertyChanged}"
+                 Style="{StaticResource DialogCardTextBox}"
+                 Grid.Row="3" Grid.Column="1" Margin="0,0,0,12"
+                 Visibility="{Binding Card.CardType, Converter={StaticResource MonthlyOnly}}" />
+
+        <!-- Thông tin xe (Monthly) -->
+        <StackPanel Grid.Row="4" Grid.Column="1" Margin="0,0,0,0" Orientation="Vertical"
+            Visibility="{Binding Card.CardType, Converter={StaticResource MonthlyOnly}}">
+            <TextBlock Text="{Binding VehicleOwnerName, StringFormat='Chủ xe: {0}'}"
+               Style="{StaticResource DialogCardLabel}"/>
+            <TextBlock Text="{Binding VehicleTypeName, StringFormat='Loại xe: {0}'}"
+               Style="{StaticResource DialogCardLabel}"/>
+            <TextBlock Text="{Binding VehicleIdentityNumber, StringFormat='Căn cước: {0}'}"
+               Style="{StaticResource DialogCardLabel}"/>
+        </StackPanel>
+
+        <!-- Hiệu lực từ (Monthly) -->
+        <TextBlock Text="Hiệu lực từ:" Style="{StaticResource DialogCardLabel}"
+                   Grid.Row="5" Grid.Column="0" Margin="0,0,8,12"
+                   Visibility="{Binding Card.CardType, Converter={StaticResource MonthlyOnly}}"/>
+        <DatePicker SelectedDate="{Binding StartDate, Mode=TwoWay}" Grid.Row="5" Grid.Column="1" Margin="0,0,0,12"
+                    Width="185"
+                    Visibility="{Binding Card.CardType, Converter={StaticResource MonthlyOnly}}"/>
+
+        <!-- Hết hạn (Monthly) -->
+        <TextBlock Text="Hết hạn:" Style="{StaticResource DialogCardLabel}"
+                   Grid.Row="6" Grid.Column="0" Margin="0,0,8,12"
+                   Visibility="{Binding Card.CardType, Converter={StaticResource MonthlyOnly}}"/>
+        <DatePicker SelectedDate="{Binding ExpiryDate, Mode=TwoWay}" Grid.Row="6" Grid.Column="1" Margin="0,0,0,12"
+                    Width="185"
+                    Visibility="{Binding Card.CardType, Converter={StaticResource MonthlyOnly}}"/>
+
+        <!-- Thông tin phí (Monthly) -->
+        <StackPanel Grid.Row="7" Grid.Column="1" Orientation="Vertical" Margin="0,2,0,0"
+            Visibility="{Binding Card.CardType, Converter={StaticResource MonthlyOnly}}">
+            <TextBlock Text="{Binding MonthlyFee, StringFormat='Phí thẻ tháng: {0:N0} VNĐ'}"
+               Style="{StaticResource DialogCardInfoText}"/>
+            <TextBlock Text="{Binding LostCardFee, StringFormat='Phí mất thẻ: {0:N0} VNĐ'}"
+               Style="{StaticResource DialogCardInfoText}"
+               Visibility="{Binding IsLostCardReissue, Converter={StaticResource BoolToVisibilityConverter}}"/>
+            <TextBlock Text="{Binding TotalFee, StringFormat='Tổng phí: {0:N0} VNĐ'}"
+               Style="{StaticResource DialogCardInfoText}" FontWeight="Bold"/>
+        </StackPanel>
+        <!-- Nút lưu/hủy -->
+        <StackPanel Grid.Row="8" Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,18,0,0">
+            <Button Content="Lưu"
+                    Style="{StaticResource DialogCardMainButton}"
+                    Command="{Binding SaveCommand}"
+                    Margin="0,0,12,0"/>
+            <Button Content="Hủy"
+                    Style="{StaticResource DialogCardCancelButton}"
+                    Command="{Binding CancelCommand}"/>
+        </StackPanel>
+    </Grid>
+</Window>

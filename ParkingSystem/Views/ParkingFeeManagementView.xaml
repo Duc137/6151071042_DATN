@@ -1,0 +1,61 @@
+﻿<UserControl x:Class="ParkingSystem.Views.ParkingFeeManagementView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ParkingSystem.ViewModels"
+             xmlns:local="clr-namespace:ParkingSystem.Views"
+             Height="Auto" Width="Auto">
+    <UserControl.DataContext>
+        <vm:ParkingFeeManagementViewModel />
+    </UserControl.DataContext>
+    <UserControl.Resources>
+        <!-- Converter đổi VehicleTypeId thành tên loại xe -->
+        <local:VehicleTypeIdToNameConverter x:Key="VehicleTypeIdToNameConverter"/>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+    </UserControl.Resources>
+
+    <Grid Margin="20" Background="#FFF">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Thanh tìm kiếm & Thêm biểu phí -->
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,14" Grid.Row="0">
+            <TextBox Width="210"
+                     Style="{StaticResource BlueCardTextBox}"
+                     Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}" />
+            <Button Content="Tìm kiếm" Command="{Binding SearchCommand}" Style="{StaticResource BlueCardButton}" />
+            <Button Content="Thêm biểu phí" Command="{Binding AddCommand}" Style="{StaticResource BlueCardButton}" />
+            <Button Content="Làm mới" Command="{Binding RefreshCommand}" Style="{StaticResource BlueCardButton}" />
+        </StackPanel>
+
+        <!-- Danh sách biểu phí -->
+        <DataGrid x:Name="FeeListDataGrid"
+                  ItemsSource="{Binding FeeList}"
+                  SelectedItem="{Binding SelectedFee, Mode=TwoWay}"
+                  AutoGenerateColumns="False"
+                  Grid.Row="1"
+                  CanUserAddRows="False"
+                  CanUserDeleteRows="False"
+                  IsReadOnly="True"
+                  Style="{StaticResource BlueCardDataGrid}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                <DataGridTextColumn Header="Loại xe" Binding="{Binding TypeName}" Width="150"/>
+                <DataGridTextColumn Header="Phí ngày" Binding="{Binding DailyFee}" Width="110"/>
+                <DataGridTextColumn Header="Phí qua đêm" Binding="{Binding OvernightFee}" Width="120"/>
+                <DataGridTextColumn Header="Phí thẻ tháng" Binding="{Binding MonthlyCardFee}" Width="130"/>
+                <DataGridTextColumn Header="Phí gia hạn thẻ" Binding="{Binding MonthlyCardRenewalFee}" Width="130"/>
+                <DataGridTextColumn Header="Phí mất thẻ" Binding="{Binding LostCardFee}" Width="110"/>
+                <DataGridTextColumn Header="Ngày tạo" Binding="{Binding CreatedAt}" Width="150"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Nút thao tác căn phải, spacing đều -->
+        <StackPanel Orientation="Horizontal" Grid.Row="2" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="Sửa" Command="{Binding EditCommand}" Style="{StaticResource BlueCardButton}" IsEnabled="{Binding CanEdit, Mode=OneWay}"/>
+            <Button Content="Xóa" Command="{Binding DeleteCommand}" Style="{StaticResource BlueCardButton}" IsEnabled="{Binding CanEdit, Mode=OneWay}"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

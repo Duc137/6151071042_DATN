@@ -1,0 +1,48 @@
+﻿<Window x:Class="ParkingSystem.Views.Dialogs.UploadImageDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tải ảnh Demo" Height="340" Width="489"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="#F5F8FF">
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/Styles/DialogCardStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Window.Resources>
+    <StackPanel Margin="26,14,26,10" VerticalAlignment="Center">
+        <TextBlock Text="Chọn ảnh demo thay cho camera"
+                   Style="{StaticResource DialogCardTitle}"
+                   HorizontalAlignment="Center" Margin="0,0,0,16"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,12">
+            <Button Name="BtnUploadPlate" Content="Chọn ảnh BIỂN SỐ"
+                    Style="{StaticResource DialogCardMainButton}" Width="180" Height="36" Margin="0,0,18,0"
+                    Click="BtnUploadPlate_Click"/>
+            <Button Name="BtnUploadFace" Content="Chọn ảnh KHUÔN MẶT"
+                    Style="{StaticResource DialogCardMainButton}" Width="180" Height="36"
+                    Click="BtnUploadFace_Click"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,0">
+            <StackPanel Margin="0,0,18,0">
+                <TextBlock Text="Ảnh biển số:" Style="{StaticResource DialogCardLabel}" Margin="0,0,0,2"/>
+                <Border BorderBrush="#A6BEE8" BorderThickness="1" CornerRadius="4">
+                    <Image Name="ImgPlate" Width="150" Height="100" Margin="0" Stretch="Uniform"/>
+                </Border>
+            </StackPanel>
+            <StackPanel>
+                <TextBlock Text="Ảnh khuôn mặt:" Style="{StaticResource DialogCardLabel}" Margin="0,0,0,2"/>
+                <Border BorderBrush="#A6BEE8" BorderThickness="1" CornerRadius="4">
+                    <Image Name="ImgFace" Width="150" Height="100" Margin="0" Stretch="Uniform"/>
+                </Border>
+            </StackPanel>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,18,0,0">
+            <Button Content="Đóng" Style="{StaticResource DialogCardCancelButton}" Width="120" Height="36" Margin="0,0,14,0"
+                    Click="BtnClose_Click"/>
+            <Button Content="Reset về camera" Style="{StaticResource DialogCardMainButton}" Width="140" Height="36"
+                    Click="BtnResetCam_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

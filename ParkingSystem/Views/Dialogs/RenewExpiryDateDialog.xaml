@@ -1,0 +1,63 @@
+﻿<Window x:Class="ParkingSystem.Views.Dialogs.RenewExpiryDateDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gia hạn thẻ tháng" Height="305" Width="550"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize" Background="#F5F8FF">
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/Styles/DialogCardStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Window.Resources>
+    <Grid Margin="22">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <!-- Tiêu đề -->
+        <TextBlock Text="Chọn thời gian gia hạn:" 
+                   Style="{StaticResource DialogCardTitle}" 
+                   Margin="0,0,0,8" Grid.Row="0"/>
+        <!-- Số tháng/năm -->
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,12" Grid.Row="1">
+            <TextBlock Text="Số tháng:" Style="{StaticResource DialogCardLabel}" Margin="0,0,8,0"/>
+            <TextBox Width="50" 
+                     Style="{StaticResource DialogCardTextBox}"
+                     Text="{Binding MonthsToRenew, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,16,0"/>
+            <TextBlock Text="Số năm:" Style="{StaticResource DialogCardLabel}" Margin="0,0,8,0"/>
+            <TextBox Width="50"
+                     Style="{StaticResource DialogCardTextBox}"
+                     Text="{Binding YearsToRenew, UpdateSourceTrigger=PropertyChanged}"/>
+        </StackPanel>
+        <!-- Radio chọn chế độ -->
+        <StackPanel Margin="0,0,0,10" Grid.Row="2" Orientation="Horizontal">
+            <RadioButton GroupName="Mode" Content="Kết thúc ở ngày cuối tháng"
+                         IsChecked="{Binding IsEndOfMonth, Mode=TwoWay}" Margin="0,0,30,0"/>
+            <RadioButton GroupName="Mode" Content="Kết thúc ở ngày cuối năm"
+                         IsChecked="{Binding IsEndOfYear, Mode=TwoWay}"/>
+        </StackPanel>
+        <!-- Phí -->
+        <StackPanel Margin="0,0,0,10" Grid.Row="3">
+            <TextBlock Text="{Binding RenewalFee, StringFormat='Phí gia hạn: {0:N0} VNĐ'}"
+                       Style="{StaticResource DialogCardInfoText}" FontWeight="Bold"/>
+            <TextBlock Text="{Binding LateFee, StringFormat='Phí trễ hạn: {0:N0} VNĐ'}"
+                       Style="{StaticResource DialogCardInfoText}" Foreground="Red"/>
+            <TextBlock Text="{Binding TotalFee, StringFormat='Tổng phí: {0:N0} VNĐ'}"
+                       Style="{StaticResource DialogCardInfoText}" Foreground="Blue" FontWeight="Bold"/>
+        </StackPanel>
+        <!-- Nút -->
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="Lưu"
+                    Style="{StaticResource DialogCardMainButton}"
+                    Command="{Binding SaveCommand}"
+                    Margin="0,0,12,0"/>
+            <Button Content="Hủy"
+                    Style="{StaticResource DialogCardCancelButton}"
+                    Command="{Binding CancelCommand}"/>
+        </StackPanel>
+    </Grid>
+</Window>

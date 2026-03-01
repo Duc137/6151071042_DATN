@@ -1,0 +1,1515 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DATN\\ParkingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\entryexitviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\entryexitviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\entryexitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\entryexitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\rfidcardmanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\rfidcardmanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\rfidcardmanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\rfidcardmanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\addeditrfidcarddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\addeditrfidcarddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\addeditrfidcarddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\addeditrfidcarddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\addeditrfidcarddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\addeditrfidcarddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\reportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\reportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\paymentlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\paymentlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\paymentlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\paymentlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\systemlogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\systemlogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\styles\\bluecardstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:styles\\bluecardstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\entryexitlogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\entryexitlogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\logsearchdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\logsearchdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\logsearchdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\logsearchdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\parkingfeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\parkingfeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\usermanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\usermanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\addedituserdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\addedituserdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\addeditparkingfeedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\addeditparkingfeedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\changepassworddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\changepassworddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\vehiclemanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\vehiclemanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\uploadimagedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\uploadimagedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\managevehicletypedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\managevehicletypedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\lostdailycarddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\lostdailycarddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\entryexitlogdetaildialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\entryexitlogdetaildialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\camerasettingdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\camerasettingdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\addeditvehicledialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\addeditvehicledialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\vehiclehistorydialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\vehiclehistorydialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\addeditparkingfeedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\addeditparkingfeedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\entryexitlogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\entryexitlogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\addeditvehicledialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\addeditvehicledialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\vehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\vehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\parkingsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:parkingsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\styles\\dialogcardstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:styles\\dialogcardstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dashboardview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dashboardview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\changepassworddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\changepassworddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\changepassworddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\changepassworddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\parkingfeemanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\parkingfeemanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\parkingfeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\parkingfeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\addeditparkingfeedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\addeditparkingfeedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\vehicletypeidtonameconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\vehicletypeidtonameconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\vehicletyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\vehicletyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\vehicletypemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\vehicletypemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\parkingfeemanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\parkingfeemanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\entryexitlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\entryexitlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\entryexitlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\entryexitlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\reportview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\reportview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\lostdailycarddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\lostdailycarddialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\lostdailycarddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\lostdailycarddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\entryexitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\entryexitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\systemlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\systemlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\systemlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\systemlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\systemlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\systemlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\camerasettingdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\camerasettingdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\vehiclehistorydialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\vehiclehistorydialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\rfidcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\rfidcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\rfidcardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\rfidcardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\uploadimagedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\uploadimagedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\vehiclemanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\vehiclemanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\usermanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\usermanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\userrolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\userrolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\userrolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\userrolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\addedituserdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\addedituserdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\inverseboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\usermanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\usermanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\managevehicletypedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\managevehicletypedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\managevehicletypedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\managevehicletypedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\vehiclemanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\vehiclemanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\vehiclehistorydialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\vehiclehistorydialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\addeditvehicledialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\addeditvehicledialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\systemlogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\systemlogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\viewmodels\\renewexpirydatedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:viewmodels\\renewexpirydatedialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\renewexpirydatedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\renewexpirydatedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\models\\shiftlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:models\\shiftlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\nulltoboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\nulltoboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\monthlyonlyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\monthlyonlyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\dialogs\\entryexitlogdetaildialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\dialogs\\entryexitlogdetaildialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\views\\rfidcardmanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:views\\rfidcardmanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|d:\\datn\\parkingsystem\\helpers\\booltostatusconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDB5FC-051D-46BE-9487-5538BA899216}|ParkingSystem.csproj|solutionrelative:helpers\\booltostatusconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 123,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddEditRFIDCardDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditRFIDCardDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\AddEditRFIDCardDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditRFIDCardDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\AddEditRFIDCardDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:50:16.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddEditRFIDCardDialogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\AddEditRFIDCardDialogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AddEditRFIDCardDialogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\AddEditRFIDCardDialogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\AddEditRFIDCardDialogViewModel.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAYwAcBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T09:43:35.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EntryExitView.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\EntryExitView.xaml",
+              "RelativeDocumentMoniker": "Views\\EntryExitView.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\EntryExitView.xaml",
+              "RelativeToolTip": "Views\\EntryExitView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T12:47:07.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EntryExitViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\EntryExitViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\EntryExitViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\EntryExitViewModel.cs",
+              "RelativeToolTip": "ViewModels\\EntryExitViewModel.cs",
+              "ViewState": "AgIAABwBAAAAAAAAAAAtwDABAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T20:37:15.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RFIDCardManagementViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\RFIDCardManagementViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RFIDCardManagementViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\RFIDCardManagementViewModel.cs",
+              "RelativeToolTip": "ViewModels\\RFIDCardManagementViewModel.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAmwKQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:32:35.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddEditRFIDCardDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditRFIDCardDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\AddEditRFIDCardDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditRFIDCardDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\AddEditRFIDCardDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-26T20:31:30.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RFIDCardManagementView.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\RFIDCardManagementView.xaml",
+              "RelativeDocumentMoniker": "Views\\RFIDCardManagementView.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\RFIDCardManagementView.xaml",
+              "RelativeToolTip": "Views\\RFIDCardManagementView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-26T21:21:48.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SystemLogView.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\SystemLogView.xaml",
+              "RelativeDocumentMoniker": "Views\\SystemLogView.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\SystemLogView.xaml",
+              "RelativeToolTip": "Views\\SystemLogView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-28T19:32:46.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaymentLogRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\PaymentLogRepository.cs",
+              "RelativeDocumentMoniker": "Services\\PaymentLogRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\PaymentLogRepository.cs",
+              "RelativeToolTip": "Services\\PaymentLogRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA7wBQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T20:40:29.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaymentLogModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\PaymentLogModel.cs",
+              "RelativeDocumentMoniker": "Models\\PaymentLogModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\PaymentLogModel.cs",
+              "RelativeToolTip": "Models\\PaymentLogModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T20:41:09.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReportViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\ReportViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ReportViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\ReportViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ReportViewModel.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAAACMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T20:36:19.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BlueCardStyles.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Styles\\BlueCardStyles.xaml",
+              "RelativeDocumentMoniker": "Styles\\BlueCardStyles.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Styles\\BlueCardStyles.xaml",
+              "RelativeToolTip": "Styles\\BlueCardStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-12T21:52:02.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ParkingFeeRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\ParkingFeeRepository.cs",
+              "RelativeDocumentMoniker": "Services\\ParkingFeeRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\ParkingFeeRepository.cs",
+              "RelativeToolTip": "Services\\ParkingFeeRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T22:05:43.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LogSearchDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\LogSearchDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\LogSearchDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\LogSearchDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\LogSearchDialog.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T16:30:06.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EntryExitLogView.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\EntryExitLogView.xaml",
+              "RelativeDocumentMoniker": "Views\\EntryExitLogView.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\EntryExitLogView.xaml",
+              "RelativeToolTip": "Views\\EntryExitLogView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-24T11:26:17.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LogSearchDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\LogSearchDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\LogSearchDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\LogSearchDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\LogSearchDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T10:19:29.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-06T19:46:49.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-28T19:31:32.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserManagementView.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\UserManagementView.xaml",
+              "RelativeDocumentMoniker": "Views\\UserManagementView.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\UserManagementView.xaml",
+              "RelativeToolTip": "Views\\UserManagementView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T10:19:07.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddEditUserDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditUserDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\AddEditUserDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditUserDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\AddEditUserDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-06T16:41:08.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddEditParkingFeeDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditParkingFeeDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\AddEditParkingFeeDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditParkingFeeDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\AddEditParkingFeeDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-28T22:10:28.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChangePasswordDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\ChangePasswordDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\ChangePasswordDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\ChangePasswordDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\ChangePasswordDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-06T16:41:48.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VehicleManagementView.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\VehicleManagementView.xaml",
+              "RelativeDocumentMoniker": "Views\\VehicleManagementView.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\VehicleManagementView.xaml",
+              "RelativeToolTip": "Views\\VehicleManagementView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-30T19:50:52.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UploadImageDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\UploadImageDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\UploadImageDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\UploadImageDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\UploadImageDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T10:19:33.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LostDailyCardDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\LostDailyCardDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\LostDailyCardDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\LostDailyCardDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\LostDailyCardDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-12T17:31:09.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CameraSettingDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\CameraSettingDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\CameraSettingDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\CameraSettingDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\CameraSettingDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-22T13:23:46.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddEditVehicleDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditVehicleDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\AddEditVehicleDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditVehicleDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\AddEditVehicleDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-04T21:34:19.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ManageVehicleTypeDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\ManageVehicleTypeDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\ManageVehicleTypeDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\ManageVehicleTypeDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\ManageVehicleTypeDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-05T19:26:36.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EntryExitLogDetailDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\EntryExitLogDetailDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\EntryExitLogDetailDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\EntryExitLogDetailDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\EntryExitLogDetailDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-28T21:12:51.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "VehicleHistoryDialog.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\VehicleHistoryDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\VehicleHistoryDialog.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\VehicleHistoryDialog.xaml",
+              "RelativeToolTip": "Views\\Dialogs\\VehicleHistoryDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-05T17:24:36.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddEditParkingFeeDialogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\AddEditParkingFeeDialogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AddEditParkingFeeDialogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\AddEditParkingFeeDialogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\AddEditParkingFeeDialogViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwBsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T22:10:46.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddEditVehicleDialogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\AddEditVehicleDialogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AddEditVehicleDialogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\AddEditVehicleDialogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\AddEditVehicleDialogViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T21:32:32.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EntryExitLogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\EntryExitLogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\EntryExitLogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\EntryExitLogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\EntryExitLogViewModel.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAQwMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T20:58:28.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Services\\UserRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\UserRepository.cs",
+              "RelativeToolTip": "Services\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:48:10.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "VehicleRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\VehicleRepository.cs",
+              "RelativeDocumentMoniker": "Services\\VehicleRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\VehicleRepository.cs",
+              "RelativeToolTip": "Services\\VehicleRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvyUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T09:50:46.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "HashHelper.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\HashHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\HashHelper.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\HashHelper.cs",
+              "RelativeToolTip": "Helpers\\HashHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T16:43:44.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ParkingSystem.csproj",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ParkingSystem.csproj",
+              "RelativeDocumentMoniker": "ParkingSystem.csproj",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ParkingSystem.csproj",
+              "RelativeToolTip": "ParkingSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-26T20:16:46.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DialogCardStyles.xaml",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Styles\\DialogCardStyles.xaml",
+              "RelativeDocumentMoniker": "Styles\\DialogCardStyles.xaml",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Styles\\DialogCardStyles.xaml",
+              "RelativeToolTip": "Styles\\DialogCardStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-12T22:47:39.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T19:46:59.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DashboardView.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\DashboardView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\DashboardView.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\DashboardView.xaml.cs",
+              "RelativeToolTip": "Views\\DashboardView.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAMwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T19:01:11.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA7wB0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T19:33:59.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginWindow.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T19:42:53.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T21:10:56.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ChangePasswordDialogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\ChangePasswordDialogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ChangePasswordDialogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\ChangePasswordDialogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ChangePasswordDialogViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAywBgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T16:37:49.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ChangePasswordDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\ChangePasswordDialog.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T17:10:48.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ParkingFeeManagementViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\ParkingFeeManagementViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ParkingFeeManagementViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\ParkingFeeManagementViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ParkingFeeManagementViewModel.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAhwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T22:09:57.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AddEditParkingFeeDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditParkingFeeDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\AddEditParkingFeeDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditParkingFeeDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\AddEditParkingFeeDialog.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwCQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T21:08:04.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ParkingFeeModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\ParkingFeeModel.cs",
+              "RelativeDocumentMoniker": "Models\\ParkingFeeModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\ParkingFeeModel.cs",
+              "RelativeToolTip": "Models\\ParkingFeeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T21:34:20.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "VehicleTypeIdToNameConverter.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\VehicleTypeIdToNameConverter.cs",
+              "RelativeDocumentMoniker": "Helpers\\VehicleTypeIdToNameConverter.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\VehicleTypeIdToNameConverter.cs",
+              "RelativeToolTip": "Helpers\\VehicleTypeIdToNameConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T19:22:06.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "VehicleTypeRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\VehicleTypeRepository.cs",
+              "RelativeDocumentMoniker": "Services\\VehicleTypeRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\VehicleTypeRepository.cs",
+              "RelativeToolTip": "Services\\VehicleTypeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T20:17:55.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "VehicleTypeModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\VehicleTypeModel.cs",
+              "RelativeDocumentMoniker": "Models\\VehicleTypeModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\VehicleTypeModel.cs",
+              "RelativeToolTip": "Models\\VehicleTypeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T21:05:19.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ParkingFeeManagementView.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\ParkingFeeManagementView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ParkingFeeManagementView.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\ParkingFeeManagementView.xaml.cs",
+              "RelativeToolTip": "Views\\ParkingFeeManagementView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T18:55:07.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "EntryExitLogModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\EntryExitLogModel.cs",
+              "RelativeDocumentMoniker": "Models\\EntryExitLogModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\EntryExitLogModel.cs",
+              "RelativeToolTip": "Models\\EntryExitLogModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T08:37:20.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "EntryExitLogRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\EntryExitLogRepository.cs",
+              "RelativeDocumentMoniker": "Services\\EntryExitLogRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\EntryExitLogRepository.cs",
+              "RelativeToolTip": "Services\\EntryExitLogRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwEgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T08:38:35.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ReportView.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\ReportView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ReportView.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\ReportView.xaml.cs",
+              "RelativeToolTip": "Views\\ReportView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T18:16:07.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "LostDailyCardDialogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\LostDailyCardDialogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LostDailyCardDialogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\LostDailyCardDialogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LostDailyCardDialogViewModel.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwDoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T17:36:52.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "LostDailyCardDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\LostDailyCardDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\LostDailyCardDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\LostDailyCardDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\LostDailyCardDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T17:37:16.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "EntryExitView.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\EntryExitView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\EntryExitView.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\EntryExitView.xaml.cs",
+              "RelativeToolTip": "Views\\EntryExitView.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAmwGkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T22:55:32.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "SystemLogger.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\SystemLogger.cs",
+              "RelativeDocumentMoniker": "Helpers\\SystemLogger.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\SystemLogger.cs",
+              "RelativeToolTip": "Helpers\\SystemLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T21:37:46.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "SystemLogRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\SystemLogRepository.cs",
+              "RelativeDocumentMoniker": "Services\\SystemLogRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\SystemLogRepository.cs",
+              "RelativeToolTip": "Services\\SystemLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T21:35:45.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "SystemLogModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\SystemLogModel.cs",
+              "RelativeDocumentMoniker": "Models\\SystemLogModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\SystemLogModel.cs",
+              "RelativeToolTip": "Models\\SystemLogModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T21:33:03.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "CurrentUser.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\CurrentUser.cs",
+              "RelativeDocumentMoniker": "Helpers\\CurrentUser.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\CurrentUser.cs",
+              "RelativeToolTip": "Helpers\\CurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T21:32:45.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\PasswordHelper.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T20:50:47.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "Models\\UserModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\UserModel.cs",
+              "RelativeToolTip": "Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:47:27.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CameraSettingDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\CameraSettingDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\CameraSettingDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\CameraSettingDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\CameraSettingDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T14:34:19.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "VehicleHistoryDialogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\VehicleHistoryDialogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\VehicleHistoryDialogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\VehicleHistoryDialogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\VehicleHistoryDialogViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T17:27:43.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "RFIDCardRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\RFIDCardRepository.cs",
+              "RelativeDocumentMoniker": "Services\\RFIDCardRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\RFIDCardRepository.cs",
+              "RelativeToolTip": "Services\\RFIDCardRepository.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAcwGkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:40:51.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "RFIDCardModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\RFIDCardModel.cs",
+              "RelativeDocumentMoniker": "Models\\RFIDCardModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\RFIDCardModel.cs",
+              "RelativeToolTip": "Models\\RFIDCardModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T21:06:33.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "UploadImageDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\UploadImageDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\UploadImageDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\UploadImageDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\UploadImageDialog.xaml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T18:40:46.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "VehicleManagementViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\VehicleManagementViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\VehicleManagementViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\VehicleManagementViewModel.cs",
+              "RelativeToolTip": "ViewModels\\VehicleManagementViewModel.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAcwOcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T21:32:01.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Helpers\\RelayCommand.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\RelayCommand.cs",
+              "RelativeToolTip": "Helpers\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T09:28:34.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T19:00:12.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "UserManagementViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\UserManagementViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\UserManagementViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\UserManagementViewModel.cs",
+              "RelativeToolTip": "ViewModels\\UserManagementViewModel.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAywDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T16:37:02.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "UserRoleRepository.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\UserRoleRepository.cs",
+              "RelativeDocumentMoniker": "Services\\UserRoleRepository.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\UserRoleRepository.cs",
+              "RelativeToolTip": "Services\\UserRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T17:27:44.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "UserRoleModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\UserRoleModel.cs",
+              "RelativeDocumentMoniker": "Models\\UserRoleModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\UserRoleModel.cs",
+              "RelativeToolTip": "Models\\UserRoleModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T17:26:52.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Services\\UserService.cs",
+              "RelativeToolTip": "Services\\UserService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T18:19:54.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "AddEditUserDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditUserDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\AddEditUserDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditUserDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\AddEditUserDialog.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T17:10:05.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "InverseBoolConverter.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\InverseBoolConverter.cs",
+              "RelativeDocumentMoniker": "Helpers\\InverseBoolConverter.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\InverseBoolConverter.cs",
+              "RelativeToolTip": "Helpers\\InverseBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T20:37:39.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "UserManagementView.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\UserManagementView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\UserManagementView.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\UserManagementView.xaml.cs",
+              "RelativeToolTip": "Views\\UserManagementView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T16:39:45.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ManageVehicleTypeDialogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\ManageVehicleTypeDialogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ManageVehicleTypeDialogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\ManageVehicleTypeDialogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ManageVehicleTypeDialogViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowEEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T19:28:29.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ManageVehicleTypeDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\ManageVehicleTypeDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\ManageVehicleTypeDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\ManageVehicleTypeDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\ManageVehicleTypeDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T19:28:57.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "VehicleManagementView.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\VehicleManagementView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\VehicleManagementView.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\VehicleManagementView.xaml.cs",
+              "RelativeToolTip": "Views\\VehicleManagementView.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T19:24:56.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "VehicleHistoryDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\VehicleHistoryDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\VehicleHistoryDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\VehicleHistoryDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\VehicleHistoryDialog.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADgvw0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T17:27:02.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "AddEditVehicleDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditVehicleDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\AddEditVehicleDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\AddEditVehicleDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\AddEditVehicleDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwCAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T21:34:54.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "BoolToVisibilityConverter.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\BoolToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "Helpers\\BoolToVisibilityConverter.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\BoolToVisibilityConverter.cs",
+              "RelativeToolTip": "Helpers\\BoolToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:48:14.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "SystemLogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\SystemLogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\SystemLogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\SystemLogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\SystemLogViewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAswGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T19:30:40.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "RenewExpiryDateDialogViewModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\ViewModels\\RenewExpiryDateDialogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RenewExpiryDateDialogViewModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\ViewModels\\RenewExpiryDateDialogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\RenewExpiryDateDialogViewModel.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAcwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T20:51:14.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "RenewExpiryDateDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\RenewExpiryDateDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\RenewExpiryDateDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\RenewExpiryDateDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\RenewExpiryDateDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T22:14:24.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "ShiftLogModel.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Models\\ShiftLogModel.cs",
+              "RelativeDocumentMoniker": "Models\\ShiftLogModel.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Models\\ShiftLogModel.cs",
+              "RelativeToolTip": "Models\\ShiftLogModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T21:40:24.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "MonthlyOnlyConverter.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\MonthlyOnlyConverter.cs",
+              "RelativeDocumentMoniker": "Helpers\\MonthlyOnlyConverter.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\MonthlyOnlyConverter.cs",
+              "RelativeToolTip": "Helpers\\MonthlyOnlyConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T09:12:28.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "NullToBoolConverter.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\NullToBoolConverter.cs",
+              "RelativeDocumentMoniker": "Helpers\\NullToBoolConverter.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\NullToBoolConverter.cs",
+              "RelativeToolTip": "Helpers\\NullToBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T21:28:24.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "EntryExitLogDetailDialog.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\EntryExitLogDetailDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Dialogs\\EntryExitLogDetailDialog.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\Dialogs\\EntryExitLogDetailDialog.xaml.cs",
+              "RelativeToolTip": "Views\\Dialogs\\EntryExitLogDetailDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T21:15:11.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "RFIDCardManagementView.xaml.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Views\\RFIDCardManagementView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\RFIDCardManagementView.xaml.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Views\\RFIDCardManagementView.xaml.cs",
+              "RelativeToolTip": "Views\\RFIDCardManagementView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:18:40.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "BoolToStatusConverter.cs",
+              "DocumentMoniker": "D:\\DATN\\ParkingSystem\\Helpers\\BoolToStatusConverter.cs",
+              "RelativeDocumentMoniker": "Helpers\\BoolToStatusConverter.cs",
+              "ToolTip": "D:\\DATN\\ParkingSystem\\Helpers\\BoolToStatusConverter.cs",
+              "RelativeToolTip": "Helpers\\BoolToStatusConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T20:50:38.567Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

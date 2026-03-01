@@ -1,0 +1,59 @@
+﻿<Window x:Class="ParkingSystem.Views.Dialogs.EntryExitLogDetailDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Chi tiết Entry/Exit Log" Height="452" Width="644"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize" Background="#F5F8FF">
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/Styles/DialogCardStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Window.Resources>
+
+    <Grid Margin="22">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <!-- Thông tin log -->
+        <StackPanel Orientation="Vertical" Margin="0,0,0,10">
+            <TextBlock Text="{Binding LogInfo}"
+                       Style="{StaticResource DialogCardLabel}"
+                       FontWeight="Bold" FontSize="16"/>
+            <TextBlock Text="{Binding TimeInfo}"
+                       Style="{StaticResource DialogCardInfoText}"
+                       Margin="0,8,0,0"/>
+            <TextBlock Text="{Binding FeeInfo}"
+                       Style="{StaticResource DialogCardInfoText}"
+                       Margin="0,4,0,0"/>
+        </StackPanel>
+        <!-- Ảnh vào/ra -->
+        <Grid Grid.Row="1" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <!-- Entry -->
+            <StackPanel>
+                <TextBlock Text="Ảnh vào"
+                           Style="{StaticResource DialogCardLabel}"
+                           FontWeight="SemiBold" FontSize="15"/>
+                <Image Width="230" Height="140" Margin="0,4,0,4"
+                       Source="{Binding EntryFaceImage}" Stretch="UniformToFill" />
+                <Image Width="230" Height="140" Margin="0,2,0,2"
+                       Source="{Binding EntryPlateImage}" Stretch="UniformToFill" />
+            </StackPanel>
+            <!-- Exit -->
+            <StackPanel Grid.Column="1">
+                <TextBlock Text="Ảnh ra"
+                           Style="{StaticResource DialogCardLabel}"
+                           FontWeight="SemiBold" FontSize="15"/>
+                <Image Width="230" Height="140" Margin="0,4,0,4"
+                       Source="{Binding ExitFaceImage}" Stretch="UniformToFill" />
+                <Image Width="230" Height="140" Margin="0,2,0,2"
+                       Source="{Binding ExitPlateImage}" Stretch="UniformToFill" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
