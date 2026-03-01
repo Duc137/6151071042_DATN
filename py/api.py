@@ -170,9 +170,9 @@ def bgr_to_base64_jpg(img_bgr, quality=85):
     return base64.b64encode(buf.tobytes()).decode("utf-8")
 
 # ========== LOAD YOLO & OCR (GIỮ PHẦN BIỂN SỐ ĐANG ỔN) ==========
-cfg_path = os.path.join(BASE_DIR, "yolov3-tiny.cfg")
-weights_path = os.path.join(BASE_DIR, "yolov3-tiny.weights")
-names_path = os.path.join(BASE_DIR, "yolo.names")
+cfg_path = os.path.join(BASE_DIR, "yolo\yolov8-tiny.cfg")
+weights_path = os.path.join(BASE_DIR, "yolo\yolov8-tiny.weights")
+names_path = os.path.join(BASE_DIR, "yolo\yolo.names")
 if not all(os.path.exists(p) for p in [cfg_path, weights_path, names_path]):
     raise FileNotFoundError("Không tìm thấy file YOLO: cfg / weights / names")
 
